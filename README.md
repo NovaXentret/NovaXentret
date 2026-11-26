@@ -1,5 +1,5 @@
 ### Hi there 👋
-My name is Torch, Torch the Dragon. If any of y'all want to DM me, I have a Twitter account (@TorchTheDwagon) and I also have a Discord, however, I won't accept random requests, so if you want my Discord, send me a message over Twitter first and I will respond when I can.
+My name is ~~Torch~~ Nova, ~~Torch the Dragon~~ Nova Xenret. If any of y'all want to DM me, I have a Twitter account (~~@TorchTheDwagon~~ @NovaXentret) and I also have a Discord, however, I won't accept random requests, so if you want my Discord, send me a message over Twitter first and I will respond when I can.
 
 My pronouns are as follows: Any, literally, call me anything, I don't mind :3
 
@@ -7,7 +7,9 @@ How to reach me: Twitter and Discord
 
 I am currently learning how to code basic stuff. I understand the overall concept of coding, I'm just learning how to do more. I strive to gain more knowledge in programming languages.
 
-Fun Fact: I play CoD way too much. ~And FNF I suppose.~ (Not anymore apparently lol) Oh, I am also dating a Canadian, and I love him dearly. 🥰
+Fun Fact: I play CoD way too much. ~And FNF I suppose.~ (Not anymore apparently lol)
+
+I've also been on HRT since March 24th, 2026. I've come a long way from who I was!
 
 ### My Stats
 ![Anurag's GitHub stats](https://github-readme-stats.vercel.app/api?username=torchthedragon&show_icons=true&theme=aura_dark&bg_color=00000000)
