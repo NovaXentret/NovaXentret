@@ -12,7 +12,7 @@ Fun Fact: I play CoD way too much. ~And FNF I suppose.~ (Not anymore apparently 
 I've also been on HRT since March 24th, 2026. I've come a long way from who I was!
 
 ### My Stats
-![Anurag's GitHub stats](https://github-readme-stats.vercel.app/api?username=torchthedragon&show_icons=true&theme=aura_dark&bg_color=00000000)
+![Anurag's GitHub stats](https://github-readme-stats.vercel.app/api?username=novaxentret&show_icons=true&theme=aura_dark&bg_color=00000000)
 
 <!--
 **TorchTheDragon/TorchTheDragon** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
